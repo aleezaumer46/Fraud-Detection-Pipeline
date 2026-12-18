@@ -1,0 +1,19 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+
+# Course prompt & internal documentation (kept local only)
+documentation/
+*.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
